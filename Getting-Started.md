@@ -1,20 +1,35 @@
-Getting Started
-This page provides detailed instructions on how to install and use the speedtest-logger.
+# Getting Started
 
-Installation
-Clone this repository:
-git clone https://github.com/cbabil/speedtest.git
-Create a virtual environment:
-python -m venv venv
-Activate the virtual environment:
-Windows:
-venv\Scripts\activate
-macOS and Linux:
-source venv/bin/activate
-Install the project in editable mode:
-pip install -e .
-Install the speedtest CLI tool. You can find instructions on the official Speedtest website: https://www.speedtest.net/apps/cli
-Usage
+This page provides detailed instructions on how to install and use the `speedtest-logger`.
+
+## Installation
+
+1.  **Clone this repository:**
+    ```bash
+    git clone https://github.com/cbabil/speedtest.git
+    ```
+2.  **Create a virtual environment:**
+    ```bash
+    python -m venv venv
+    ```
+3.  **Activate the virtual environment:**
+    *   **Windows:**
+        ```bash
+        venv\\Scripts\\activate
+        ```
+    *   **macOS and Linux:**
+        ```bash
+        source venv/bin/activate
+        ```
+4.  **Install the project in editable mode:**
+    ```bash
+    pip install -e .
+    ```
+5.  **Install the `speedtest` CLI tool.** You can find instructions on the official Speedtest website: [https://www.speedtest.net/apps/cli](https://www.speedtest.net/apps/cli)
+
+## Usage
+
+```bash
 speedtest-logger --help
 Options
 --template: The template to use for formatting the output. Defaults to json.
